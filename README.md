@@ -18,6 +18,7 @@ Hello, I'm **Kagaya**.
 - **[Kagaya's Blog](https://kagayakihikari.cn/)** — Notes, reflections, and little moments from everyday life.
 - **[Thumbnail-based Blur](https://github.com/KagayakiHikari/thumbnail-based-blur)** — Exploring blur effects using thumbnails.
 - **[Open Blog Framework](https://github.com/KagayakiHikari/open-blog-framework)** — A lightweight blog framework built with Node.js and SQLite.
+- **[polaris-steamos](https://github.com/KagayakiHikari/polaris-steamos)** — Native ARM64 Linux gaming bring-up for Xiaomi Mi MIX 2S .
 
 <br>
 
